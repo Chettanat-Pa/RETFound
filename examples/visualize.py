@@ -1,7 +1,6 @@
 """
-Based on: https://github.com/Jonlysun/DERETFound/blob/master/visualize.py"""
-
-
+Based on: https://github.com/Jonlysun/DERETFound/blob/master/visualize.py
+"""
 
 import sys
 import os
